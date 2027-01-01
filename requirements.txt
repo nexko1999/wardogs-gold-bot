@@ -1,5 +1,5 @@
 # 2026-11-05: soupsieve 3.0.4 반영, CI 통과·GitHub 확인 모드(dry_run)로 실사이트 파싱 확인 (업그레이드 시 같은 방법으로 재검증)
-curl_cffi==0.17.0
+curl_cffi==0.17.1
 beautifulsoup4==4.15.0
 soupsieve==3.0.4
 cffi==2.1.1
